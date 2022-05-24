@@ -70,9 +70,6 @@ Design No. | Objective | Score Allocated | Justification for the Score
 
 ### 5.5 Interaction between Subsystems
 
-<html>
-<body>
-
 ### Subsystem List
 
 SL. No. | Subsystem
@@ -86,7 +83,6 @@ SL. No. | Subsystem
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
 Subsystem 1 | Subsystem 2 | Subsystem 3
 -- | -- | --
