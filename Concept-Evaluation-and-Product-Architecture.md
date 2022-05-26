@@ -15,20 +15,11 @@ Objectives | Weights
 Safety | 9
 Ease of use | 7
 Portability | 6
-Use of standard parts | 5
-Cost | 2
+Effectiveness of machine | 5
+Cost | 4
 
-|Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4|
-|------------------|---------|----------|----------|----------|---------|
-Safety | 9 | (+) | (+) | (++) | Datum
-Ease of use | 7 | 0 | 0 | (+) | Datum
-Portability | 6 | (--) | (-) | (-) | Datum
-Use of standard parts | 5 | (+) | (+) | (+) | Datum
-Cost | 2 | 0 | 0 | (-) | Datum
-Score(+) |   | 14 | 14 | 23 | 0
-Score (-) |   | -12 | -6 | -8 | 0
-Total |   | 2 | 8 | 15 | 0
-
+</body>
+</html>
 </body>
 </html>
 
@@ -37,32 +28,43 @@ Total |   | 2 | 8 | 15 | 0
 <html>
 <body>
 
-Design No. | Objective | Score Allocated | Justification for the Score
--- | -- | -- | --
-1 | Safety | 9 | |it is safer than datum
-| |Ease of Use | 0 | |it is easily used as datum
-| |Portability | -12 | |it is difficult to be moved
-| |Use of Standard Parts | 5 | |the used parts are standard
-| |Cost | 0 | |the cost is same as datum
-2 | Safety | 9 | |safety is better than datum
-| |Ease of Use | 0 | |handling is similar to datum
-| |Portability | -6 | |it is difficult to be moved
-| |Use of Standard Parts | 5 | |the used parts are standard
-| |Cost | 0 | |the cost is same as datum
-3 | Safety | 18 | |it is very safe to use
-| |Ease of Use | 7 | |more easy to use
-| |Portability | -6 | |it is difficult to be moved
-| |Use of Standard Parts | 5 | |the used parts are standard
-| |Cost | -2 | |it is not cost efficient
-4 | Safety | 0 | |Datum
-| |Ease of Use | 0 | |Datum
-| |Portability | 0 | |Datum
-| |Use of Standard Parts | 0 | |Datum
-| |Cost | 0 | |Datum
+<html>
+<body>
+
+|Design Number|Objective | Score Allocated | Justification for the Score
+--|-- | -- | --
+1|Safety | 9 | It is not prone to any injuries as it is automatic and the person's hands stays away from the machine
+| |Ease of Use | -7 | It is not easy to use beacuse of its automatic nature
+| |Portability | -12 | It is long in shape and has more mass
+| |Effectiveness of machine | -5 | It takes time to complete the operation as we have to wait till the paper reaches the machine and till it completes the operation| Cost | -8 | The materials required to build it are costly
+2 |Safety | 0 | Datum
+| |Ease of Use | 0 | Datum
+| |Portability | 0 | Datum
+| |Effectiveness of machine | 0 | Datum
+| |Cost | 0 | Datum
+|3 |Safety | 9 | It is not prone to any injuries as it is automatic and the person's hands stays away from the machine
+| |Ease of Use | -7 | It is not easy to use beacuse of its automatic nature
+| |Portability | -6 | It is comparatively longer then datum
+| |Effectiveness of machine | 0 | Though the operation takes less time,it takes time to make the paper reach the machine from the bunch of papers
+| |Cost | 4 | It is cost effective
+|4 |Safety | 18 | It is not prone to any injuries as it is automatic and the person's hands stays away from the machine
+| |Ease of Use | -7 | It is not easy to use because of its automatic nature
+| |Portability | -12 | It has more mass
+| |Effectiveness of machine | 0 | The punching opertaion takes more time
+| |Cost | -8 | The materials required to build it are not costly
+| 5|Safety | 0 | Though the person's hands will be near the machine,It is adequately safe
+| |Ease of Use | 7 | It is easy to use.Only placing the paper is enough.
+| |Portability | 12 | It is small and has less mass.
+| |Effectiveness of machine | 0 | It is very time efficient
+| |Cost | 4 | The materials required to build it are not costly
 
 ### 5.2 Selected Design
 
+![WhatsApp Image 2022-05-26 at 9 28 34 PM](https://user-images.githubusercontent.com/104917242/170550131-f58917a5-a781-4aa1-9911-15d9c05100d8.jpeg)
+
 ### 5.3 Product Architecture
+
+![WhatsApp Image 2022-05-26 at 9 28 34 PM](https://user-images.githubusercontent.com/104917242/170550154-06bfe15a-9dfa-4343-bca2-dade246f05f9.jpeg)
 
 ### 5.4 Function Clustering
 
