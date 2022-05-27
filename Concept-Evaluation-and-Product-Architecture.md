@@ -10,42 +10,49 @@
 
 ### Weights to the objectives
 
-Objectives | Weights
--- | --
-Safety | 9
-Ease of use | 7
-Portability | 6
-Effectiveness of machine | 5
-Cost | 4
+ Sl.No|Objectives | Weights
+--|-- | --
+|1|User friendly| 9
+|2|Working 24/7| 7
+|3|Portability | 6
+|4|Semi-Automatic| 5
+|5|Cost | 4
+|6|Aesthetic design|3
 
 ### Justifications for the score given
 
 |Design Number|Objective | Score Allocated | Justification for the Score
 --|-- | -- | --
-1|Safety | 9 | It is not prone to any injuries as it is automatic and the person's hands stays away from the machine
-| |Ease of Use | -7 | It is not easy to use beacuse of its automatic nature
+1|User friendly| 9 | It is not prone to any injuries as it is automatic and the person's hands stays away from the machine
+| |Working 24/7 | -7 | It is not easy to use beacuse of its automatic nature
 | |Portability | -12 | It is long in shape and has more mass
-| |Effectiveness of machine | -5 | It takes time to complete the operation as we have to wait till the paper reaches the machine and till it completes the operation| Cost | -8 | The materials required to build it are costly
-2 |Safety | 0 | Datum
-| |Ease of Use | 0 | Datum
+| |Semi-Automatic | -5 | It takes time to complete the operation as we have to wait till the paper reaches the machine and till it completes the operation
+| |Cost | -8 | The materials required to build it are costly
+| |Aesthetic design|
+2 |User friendly | 0 | Datum
+| |Working 24/7| 0 | Datum
 | |Portability | 0 | Datum
-| |Effectiveness of machine | 0 | Datum
+| |Semi-Automatic| 0 | Datum
 | |Cost | 0 | Datum
-|3 |Safety | 9 | It is not prone to any injuries as it is automatic and the person's hands stays away from the machine
-| |Ease of Use | -7 | It is not easy to use beacuse of its automatic nature
+| |Aesthetic design|
+|3 |User friendly | 9 | It is not prone to any injuries as it is automatic and the person's hands stays away from the machine
+| |Working 24/7| -7 | It is not easy to use beacuse of its automatic nature
 | |Portability | -6 | It is comparatively longer then datum
-| |Effectiveness of machine | 0 | Though the operation takes less time,it takes time to make the paper reach the machine from the bunch of papers
+| |Semi-Automatic| 0 | Though the operation takes less time,it takes time to make the paper reach the machine from the bunch of papers
 | |Cost | 4 | It is cost effective
-|4 |Safety | 18 | It is not prone to any injuries as it is automatic and the person's hands stays away from the machine
-| |Ease of Use | -7 | It is not easy to use because of its automatic nature
+| |Aesthetic design|
+|4 |User friendly | 18 | It is not prone to any injuries as it is automatic and the person's hands stays away from the machine
+| |Working 24/7 | -7 | It is not easy to use because of its automatic nature
 | |Portability | -12 | It has more mass
-| |Effectiveness of machine | 0 | The punching opertaion takes more time
+| |Semi-Automatic| 0 | The punching opertaion takes more time
 | |Cost | -8 | The materials required to build it are not costly
-| 5|Safety | 0 | Though the person's hands will be near the machine,It is adequately safe
-| |Ease of Use | 7 | It is easy to use.Only placing the paper is enough.
+| |Aesthetic design|
+| 5|User friendly| 0 | Though the person's hands will be near the machine,It is adequately safe
+| |Working 24/7 | 7 | It is easy to use.Only placing the paper is enough.
 | |Portability | 12 | It is small and has less mass.
-| |Effectiveness of machine | 0 | It is very time efficient
+| |Semi-Automatic | 0 | It is very time efficient
 | |Cost | 4 | The materials required to build it are not costly
+| |Aesthetic design|
 
 ### 5.2 Selected Design
 
