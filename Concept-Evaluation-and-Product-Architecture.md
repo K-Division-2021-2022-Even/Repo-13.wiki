@@ -18,18 +18,7 @@ Portability | 6
 Effectiveness of machine | 5
 Cost | 4
 
-</body>
-</html>
-</body>
-</html>
-
 ### Justifications for the score given
-
-<html>
-<body>
-
-<html>
-<body>
 
 |Design Number|Objective | Score Allocated | Justification for the Score
 --|-- | -- | --
@@ -68,7 +57,7 @@ Cost | 4
 
 ### 5.4 Function Clustering
 
-![Untitled3](https://user-images.githubusercontent.com/104917242/170623103-46599488-fd4b-4cf5-97f4-38b4a763e21a.png)
+![cluster](https://user-images.githubusercontent.com/104917242/170634736-d0ef9ae2-9344-4858-9f7f-8037770a0ba1.png)
 
 ### 5.5 Interaction between Subsystems
 
@@ -86,7 +75,7 @@ SL. No. | Subsystem
 <html>
 <body>
 
-Subsystem 1 | Subsystem 2 | Subsystem 3
+Handling paper unit | Handling punch unit |  Indication unit
 -- | -- | --
 Spatial | yes | yes
 Data | no | yes
@@ -95,13 +84,13 @@ Material | yes | no
 <html>
 <body>
 
-Subsystem 2 | Subsystem 1 | Subsystem 3
+Handling punch unit | Handling paper unit | Indication unit
 -- | -- | --
 Spatial | yes | no
 Data | yes | yes
 Material | yes | no
 
-Subsystem 3 | Subsystem 1 | Subsystem 2
+  Indication unit |Handling paper unit  | Handling punch unit
 -- | -- | --
 Spatial | no | no
 Data | yes | yes
