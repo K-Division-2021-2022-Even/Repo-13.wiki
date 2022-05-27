@@ -68,7 +68,7 @@ Cost | 4
 
 ### 5.4 Function Clustering
 
-![Untitled2](https://user-images.githubusercontent.com/104917242/169845374-120f446b-49d9-4168-b4bb-735ed6a20f5d.png)
+![Untitled3](https://user-images.githubusercontent.com/104917242/170623103-46599488-fd4b-4cf5-97f4-38b4a763e21a.png)
 
 ### 5.5 Interaction between Subsystems
 
@@ -100,9 +100,6 @@ Subsystem 2 | Subsystem 1 | Subsystem 3
 Spatial | yes | no
 Data | yes | yes
 Material | yes | no
-
-<html>
-<body>
 
 Subsystem 3 | Subsystem 1 | Subsystem 2
 -- | -- | --
