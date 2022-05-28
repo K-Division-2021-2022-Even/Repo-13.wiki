@@ -68,7 +68,7 @@ Total||-8|0|10|-16|34
 
 ### 5.4 Function Clustering
 
-![cluster](https://user-images.githubusercontent.com/104917242/170634736-d0ef9ae2-9344-4858-9f7f-8037770a0ba1.png)
+![cluster](https://user-images.githubusercontent.com/104917242/170821181-a0639be7-755d-4d1c-a02f-ee6c6a20b9c0.png)
 
 ### 5.5 Interaction between Subsystems
 
