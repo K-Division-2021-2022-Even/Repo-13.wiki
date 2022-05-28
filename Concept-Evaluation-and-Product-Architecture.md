@@ -1,7 +1,5 @@
 # Concept Evaluation and Product Architecture
 ## Pugh Chart
-### 5.1 Justifications for the score given
-
 ### Weights to the objectives
 
  Sl.No|Objectives | Weights
@@ -12,6 +10,18 @@
 |4|Semi-Automatic| 5
 |5|Cost | 4
 |6|Aesthetic design|3
+
+Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5
+-- | -- | -- | -- | -- | -- | --
+User friendly|9| -9| 0|-9 |-9|0|
+Working 24/7| 7|7|0|7|7|7|
+Portability|6|-12|0|6|-12|12
+Semi-Automatic|5|5|0|5|5|5|
+Cost| 4 |4|0|4|-4|4
+Aesthetic design|3|-3|0|-3|-3|6
+Score(+)||16|0|22|12|34
+Score(-)||24|0|12|28|0
+Total||-8|0|10|-16|34
 
 ### Justifications for the score given
 
@@ -44,7 +54,7 @@
 | 5|User friendly| 0 | Though the person's hands will be near the machine,It is adequately safe
 | |Working 24/7 | 7 | It is easy to use .Only placing the paper is enough.
 | |Portability | 12 | It is small and has less mass.
-| |Semi-Automatic | 0 | It is very time efficient
+| |Semi-Automatic | 5 | It is very time efficient
 | |Cost | 4 | The materials required to build it are not costly
 | |Aesthetic design|6| It is good
 
