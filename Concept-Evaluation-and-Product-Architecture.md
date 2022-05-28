@@ -22,7 +22,7 @@
 | |Portability | -12 | It is long in shape and has more mass
 | |Semi-Automatic | 5 | It takes less time to complete the operation as we have to place the paper directly at workpiece
 | |Cost | 4 | The materials required to build it are less costly
-| |Aesthetic design|-3| 
+| |Aesthetic design|-3| It is simplistic.
 2 |User friendly | 0 | Datum
 | |Working 24/7| 0 | Datum
 | |Portability | 0 | Datum
@@ -69,12 +69,6 @@ SL. No. | Subsystem
 1 | Handling paper unit
 2 | Handling punch unit
 3 | Indication unit
-
-</body>
-</html>
-
-<html>
-<body>
 
 Handling paper unit | Handling punch unit |  Indication unit
 -- | -- | --
