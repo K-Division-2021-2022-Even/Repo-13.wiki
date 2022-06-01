@@ -60,17 +60,13 @@ Total||-8|0|10|-16|34
 
 ### 5.2 Selected Design
 
-![WhatsApp Image 2022-05-26 at 9 28 34 PM](https://user-images.githubusercontent.com/104917242/170550131-f58917a5-a781-4aa1-9911-15d9c05100d8.jpeg)
+![image](https://user-images.githubusercontent.com/104917242/171357433-8e1f0f46-512c-4337-8e29-640b7a579028.png)
 
-### 5.3 Product Architecture
-
-![WhatsApp Image 2022-05-26 at 9 28 34 PM](https://user-images.githubusercontent.com/104917242/170550154-06bfe15a-9dfa-4343-bca2-dade246f05f9.jpeg)
-
-### 5.4 Function Clustering
+### 5.3 Function Clustering
 
 ![cluster](https://user-images.githubusercontent.com/104917242/170821181-a0639be7-755d-4d1c-a02f-ee6c6a20b9c0.png)
 
-### 5.5 Interaction between Subsystems
+### 5.4 Interaction between Subsystems
 
 ### Subsystem List
 
